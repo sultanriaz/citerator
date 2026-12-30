@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6+-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![React](https://img.shields.io/badge/React-19+-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![React](https://img.shields.io/badge/React-18.3.1-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![Qdrant](https://img.shields.io/badge/Qdrant-Hybrid_Search-DC2626?style=for-the-badge&logo=qdrant&logoColor=white)](https://qdrant.tech)
 [![Langfuse](https://img.shields.io/badge/Langfuse-Observability-000000?style=for-the-badge&logo=langfuse&logoColor=white)](https://langfuse.com)
 [![Ragas](https://img.shields.io/badge/Ragas-Evaluation-4F46E5?style=for-the-badge&logo=checkmarx&logoColor=white)](https://ragas.io)
@@ -16,7 +16,7 @@ An enterprise-grade Retrieval-Augmented Generation (RAG) platform purpose-built 
 
 ```mermaid
 flowchart TD
-    User["Compliance Analyst / Auditor"] --> ClientUI["Next-Gen React 19 UI & REST API"]
+    User["Compliance Analyst / Auditor"] --> ClientUI["Next-Gen React 18.3.1 UI & REST API"]
     
     subgraph "Boundary 1: Server-Side Identity & Auth"
         ClientUI --> AuthGate["API Key & Server Tenant Registry (deps.py)"]
@@ -182,7 +182,7 @@ citerator/
 ├── observability/        # Langfuse tracing integration and structured logging
 ├── queue/                # Ingestion background queues (inline / Redis RQ)
 └── retrieval/            # Hybrid search, Qdrant filters, RRF, and cross-encoder rerankers
-frontend/                 # React 19 + TypeScript + Vite modern web UI
+frontend/                 # React 18.3.1 + TypeScript + Vite modern web UI
 tests/                    # Comprehensive unit, integration, and security test suite
 docker/                   # Docker Compose topologies for Qdrant and dependencies
 ```
